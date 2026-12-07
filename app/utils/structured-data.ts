@@ -46,7 +46,7 @@ export function organizationJsonLd(siteUrl: string) {
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': office.street,
-      'postalCode': office.zip,
+      ...(office.zip ? { 'postalCode': office.zip } : {}),
       'addressLocality': office.city,
       'addressCountry': 'SE',
     },

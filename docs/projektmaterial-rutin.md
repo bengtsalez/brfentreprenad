@@ -16,7 +16,7 @@ Projektet ska vara publicerat på `/referensprojekt/<slug>/`, vilket betyder att
 
 Spara godkännandena skriftligt (e-post räcker) tillsammans med projektets underlag. Användningsrätt för webbplatsen gäller inte automatiskt för sociala medier eller film. Fråga uttryckligen.
 
-Projekt som utförts av Byggproffs Skåne AB anges som det. Formuleringen om relationen är: "BRF Entreprenad är ett varumärke inom Byggproffs Skåne AB."
+Projekt som utförts av B.P.S AB anges som det. Formuleringen om relationen är: "BRF Entreprenad är ett varumärke inom B.P.S AB."
 
 ## LinkedIn-inlägg
 
@@ -48,7 +48,7 @@ Med leverantör (till exempel tillverkare av räcken eller material) eller med b
 Kontrollera den riktiga profilen, inloggad med företagets konto. Skapa ingen ny profil om en redan finns.
 
 - [ ] Namn: BRF Entreprenad, utan extra sökord i namnet.
-- [ ] Adress: Östergatan 112, 261 32 Landskrona. Ange bara adresser där företaget har ett kontor.
+- [ ] Adress: Landskronavägen 779, Rydebäck. Ange bara adresser där företaget har ett kontor.
 - [ ] Telefon: 010-160 05 06. Webbplats: https://www.brfentreprenad.se/
 - [ ] Kategorier: välj de som beskriver verksamheten (till exempel byggentreprenör). Lägg inte till kategorier för tjänster som inte erbjuds.
 - [ ] Verksamhetsområde: stämmer med webbplatsen (Halmstad till Falsterbo).

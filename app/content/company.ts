@@ -3,19 +3,20 @@ import type { ContactDetail } from '~/types/content'
 
 /** BRF Entreprenad är ett varumärke inom bolaget. */
 export const legalEntity = {
-  name: 'Byggproffs Skåne AB',
-  orgNumber: '559073-9669',
+  name: 'B.P.S AB',
+  orgNumber: '559204-4183',
 }
 
 export const brandRelation = `BRF Entreprenad är ett varumärke inom ${legalEntity.name}.`
 
 export const office = {
-  street: 'Östergatan 112',
-  zip: '261 32',
-  city: 'Landskrona',
+  street: 'Landskronavägen 779',
+  /** Postnumret är inte bekräftat ännu. Lämna tomt tills det är det. */
+  zip: '',
+  city: 'Rydebäck',
 }
 
-export const officeAddress = `${office.street}, ${office.zip} ${office.city}`
+export const officeAddress = `${office.street}, ${[office.zip, office.city].filter(Boolean).join(' ')}`
 
 export const phone = {
   display: '010-160 05 06',

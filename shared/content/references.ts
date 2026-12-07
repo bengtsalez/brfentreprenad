@@ -7,7 +7,7 @@
  *
  * Projekt som utförts av ett annat bolag får bara användas om `performedBy`
  * anger det bolaget och relationen är bekräftad. BRF Entreprenad är ett
- * varumärke inom Byggproffs Skåne AB (UNDERLAG.md, avsnitt 5).
+ * varumärke inom B.P.S AB (UNDERLAG.md, avsnitt 5).
  *
  * Exempel på struktur (påhittat, publicera inte):
  * {
@@ -23,7 +23,7 @@
  *   services: ['/tjanster/fasad-balkong-och-tak/fasadrenovering/'],
  *   inquiryService: 'fasadrenovering',
  *   year: '2025',
- *   performedBy: 'Byggproffs Skåne AB',
+ *   performedBy: 'B.P.S AB',
  *   role: 'Totalentreprenör',
  *   startingPoint: 'Hur fasaden såg ut och varför föreningen behövde göra något.',
  *   scope: ['Omputsning av gatufasad', 'Byte av fönsterbleck'],
@@ -49,7 +49,7 @@ export const caseStudies: CaseStudy[] = [
     services: ['/tjanster/fasad-balkong-och-tak/balkongrenovering/'],
     inquiryService: 'balkongrenovering',
     year: '2026',
-    performedBy: 'Byggproffs Skåne AB',
+    performedBy: 'B.P.S AB',
     role: 'Totalentreprenör',
     startingPoint: 'Vid en översyn av fastigheterna konstaterades att balkongerna hade nått slutet av sin livslängd, både utseendemässigt och konstruktivt.',
     scope: [
@@ -80,7 +80,7 @@ export const caseStudies: CaseStudy[] = [
     services: ['/tjanster/mark-grund-och-utemiljo/dranering-och-markarbeten/'],
     inquiryService: 'dränering-och-markarbeten',
     year: '2026',
-    performedBy: 'Byggproffs Skåne AB',
+    performedBy: 'B.P.S AB',
     role: 'Totalentreprenör',
     startingPoint: 'Vid en översyn av fastigheterna konstaterades att dräneringen var otillräcklig och att marken runt husen behövde åtgärdas för att förhindra fuktskador.',
     scope: [
@@ -110,7 +110,7 @@ export const caseStudies: CaseStudy[] = [
     services: ['/tjanster/mark-grund-och-utemiljo/dranering-och-markarbeten/'],
     inquiryService: 'separering-av-dagvatten',
     year: '2026',
-    performedBy: 'Byggproffs Skåne AB',
+    performedBy: 'B.P.S AB',
     role: 'Totalentreprenör',
     startingPoint: 'Efter ett föreläggande från NSVA behövde fastigheterna separera dag- och spillvatten för att uppfylla gällande krav.',
     scope: [

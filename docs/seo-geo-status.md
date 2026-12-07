@@ -7,7 +7,7 @@ Genomförande av `docs/BRF_Entreprenad_SEO_GEO_Claude.md`. Senast uppdaterad 202
 Specifikationen utgick från commit 5913e2e. Den aktuella koden hade redan löst delar av uppdraget:
 
 - Juridiskt namn och organisationsnummer var bekräftade och fanns i `app/content/company.ts`.
-- Relationen till Byggproffs Skåne var bekräftad: "BRF Entreprenad är ett varumärke inom Byggproffs Skåne AB."
+- Relationen till B.P.S AB var bekräftad: "BRF Entreprenad är ett varumärke inom B.P.S AB."
 - Referenslistan var inte tom. Ett verkligt projekt (balkongrenovering i Landskrona) var publicerat, men projektsidan saknades i sitemap.xml.
 - Bygget hade ingen global 200-fallback. Netlify använder `404.html` för okända adresser.
 - `/verksamhetsomrade/` var planerad men saknade sida.

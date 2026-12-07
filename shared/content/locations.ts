@@ -22,19 +22,19 @@ const priorityServices = [
 
 export const locations: LocationPage[] = [
   {
-    // Utkast. Kontoret och referensprojektet är bekräftade, men lokal
+    // Utkast. Referensprojektet är bekräftat, men lokal
     // erfarenhet utöver det saknas. Se `missing`.
     slug: 'landskrona',
     status: 'draft',
     name: 'Landskrona',
     metaTitle: 'Renovering och fastighetsservice för föreningar i Landskrona',
-    metaDescription: 'BRF Entreprenad har kontor på Östergatan i Landskrona och tar uppdrag åt bostadsrättsföreningar och fastighetsägare i staden.',
-    lead: 'Vårt kontor ligger på Östergatan i Landskrona. Härifrån utgår projektledarna när vi arbetar med föreningar och fastighetsägare i staden.',
+    metaDescription: 'BRF Entreprenad tar uppdrag åt bostadsrättsföreningar och fastighetsägare i Landskrona. Kontoret ligger i närliggande Rydebäck.',
+    lead: 'Vårt kontor ligger på Landskronavägen i Rydebäck, mellan Helsingborg och Landskrona. Härifrån utgår projektledarna när vi arbetar med föreningar och fastighetsägare i Landskrona.',
     sections: [
       {
-        title: 'Kontoret i Landskrona',
+        title: 'Kontoret i Rydebäck',
         paragraphs: [
-          'Kontoret ligger på Östergatan 112. Härifrån tar vi uppdrag från Halmstad till Falsterbo.',
+          'Kontoret ligger på Landskronavägen 779 i Rydebäck. Härifrån tar vi uppdrag från Halmstad till Falsterbo.',
         ],
       },
       {

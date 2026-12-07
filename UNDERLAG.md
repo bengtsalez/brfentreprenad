@@ -8,8 +8,8 @@ Bilder läggs i mappen `underlag/bilder/`. Format och storlek spelar ingen roll.
 
 ## 1. Företagsuppgifter
 
-- Juridiskt bolagsnamn: Byggproffs Skåne AB
-- Organisationsnummer: 559073-9669
+- Juridiskt bolagsnamn: B.P.S AB
+- Organisationsnummer: 559204-4183
 
 ---
 
@@ -22,7 +22,7 @@ Svaren används för att skriva policyn. Ni får granska texten innan den public
 - Vilka på företaget läser förfrågningarna: Samtliga Projektledare
 - Hur länge sparas förfrågningar i Netlify: 12 månader
 - Hur länge sparas de i e-posten eller i andra system: 12 månader
-- Förs förfrågningar vidare till något annat bolag, till exempel Byggproffs Skåne? Om ja, vilket och varför: Förfrågningar förs vidare till någon utav projektledarna inom BRFEntreprenad/Byggproffs Skåne AB.
+- Förs förfrågningar vidare till något annat bolag, till exempel B.P.S AB? Om ja, vilket och varför: Förfrågningar förs vidare till någon utav projektledarna inom BRFEntreprenad/B.P.S AB.
 - Används något kundregister eller CRM? Om ja, vilket: Egenutvecklat
 
 ---
@@ -82,9 +82,9 @@ Beskriv hur ni faktiskt gör i dag. Det som står här kommer att stå på webbp
 
 ---
 
-## 5. Byggproffs Skåne
+## 5. B.P.S AB
 
-- Hur hänger BRF Entreprenad och Byggproffs Skåne ihop (samma ägare, systerbolag, tidigare namn, underentreprenör, annat): BRF Entreprenad är ett varumärke inom Byggproffs Skåne AB
+- Hur hänger BRF Entreprenad och B.P.S AB ihop (samma ägare, systerbolag, tidigare namn, underentreprenör, annat): BRF Entreprenad är ett varumärke inom B.P.S AB
 - Får relationen beskrivas på webbplatsen (ja/nej): Ja
 - Föreslagen formulering, om ni har en: Som ett varumärke inom koncernen
 
@@ -105,7 +105,7 @@ Tjänster att välja bland: Fasadrenovering, Balkongrenovering, Dränering, Fast
 - Fastighetstyp (till exempel "Flerbostadshus, 48 lägenheter, byggt 1965"): Flerbostadshus, 20 balkonger, byggt 1948.
 - Tjänst eller tjänster: Reparation av skadade balkonger samt totalrenovering med rivning, förstärkning och gjutning på en del av balkongerna.
 - Uppdrag i en mening (till exempel "Fasadrenovering som totalentreprenad"): Balkongrenovering i Landskrona
-- Vilket bolag utförde arbetet: Byggproffs Skåne AB
+- Vilket bolag utförde arbetet: B.P.S AB
 - Bolagets roll (totalentreprenör, underentreprenör, annat): Totalentreprenör
 - Vem var avtalspart med beställaren: Jonas Jönsson
 - Utgångsläge, vad var problemet eller behovet: Efter en översyn av fastigheterna noterades att balkongernas livslängd har löpt ut både utseende och strukturellt.
@@ -164,7 +164,7 @@ Sidan `/verksamhetsomrade/` är publicerad med det som är bekräftat: Halmstad 
 ### Området
 - Ingår hela Skåne, eller bara orterna längs kusten mellan Halmstad och Falsterbo? Beskriv gränsen:
 - Finns det kommuner eller orter ni inte tar uppdrag i:
-- Har ni fler kontor eller arbetsplatser än Östergatan 112 i Landskrona (ja/nej, vilka):
+- Har ni fler kontor eller arbetsplatser än Landskronavägen 779 i Rydebäck (ja/nej, vilka):
 
 ### Ortssidor
 En ortssida publiceras först när den har egen lokal fakta. Utkast finns för Landskrona, Helsingborg och Malmö i `shared/content/locations.ts`. Fyll i per ort:

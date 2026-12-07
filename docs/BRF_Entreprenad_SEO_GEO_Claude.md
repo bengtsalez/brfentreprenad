@@ -93,7 +93,7 @@ Tidigare sitemap utgick endast från publishedPages(). Enskilda referensprojekt 
 
 * Skapa en återanvändbar företagsidentitet med stabilt @id på produktionsdomänen.
 * Återanvänd bekräftat namn, telefon, e-post, adress och verksamhetsområde. Lägg till juridiskt namn och organisationsnummer endast om verifierat underlag finns.
-* Beskriv kopplingen till Byggproffs Skåne först när relationen är bekräftad. Överför inte dess projekt, omdömen eller meriter som BRF Entreprenads egna.
+* Beskriv kopplingen till B.P.S AB först när relationen är bekräftad. Överför inte dess projekt, omdömen eller meriter som BRF Entreprenads egna.
 * Generera BreadcrumbList från samma data som de synliga brödsmulorna på tjänster, projekt, ortssidor och guider.
 * På publicerade guider: använd relevant Article-data med riktig rubrik, författare eller granskare och verkliga datum. Utelämna obekräftade fält.
 * Strukturerad data ska matcha synligt innehåll. Skapa inte betygsdata eller falska omdömen.
@@ -252,7 +252,7 @@ Leverera ändringarna i aktuell arbetskopia och följande redovisning:
 
 Uppdatera UNDERLAG.md och LAUNCH_CHECKLIST.md utan att skriva över befintliga svar eller markera overifierade kontroller som klara. Lägg exempelvis till docs/seo-geo-status.md med genomförda kontroller och återstående punkter om motsvarande dokument saknas.
 
-Viktigast att samla in är juridiskt bolagsnamn, organisationsnummer, relation till Byggproffs Skåne, tre riktiga referensprojekt, projektbilder, lokal erfarenhet per ort, bekräftade författare eller granskare samt vald analystjänst.
+Viktigast att samla in är juridiskt bolagsnamn, organisationsnummer, relation till B.P.S AB, tre riktiga referensprojekt, projektbilder, lokal erfarenhet per ort, bekräftade författare eller granskare samt vald analystjänst.
 
 ## 15. Officiella källor att kontrollera vid genomförandet
 
